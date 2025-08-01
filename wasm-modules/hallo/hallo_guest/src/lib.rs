@@ -1,4 +1,5 @@
-#[no_mangle]
+#[allow(invalid_null_arguments)]
+#[unsafe(no_mangle)]
 pub fn greet(ptr: i32, len: i32) {
     let hallo = "Hallo, ";
 
